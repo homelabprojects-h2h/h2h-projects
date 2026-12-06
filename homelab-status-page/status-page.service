@@ -1,0 +1,15 @@
+[Unit]
+Description=Homelab status page
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+# Change "you" to your Linux username (run: whoami)
+User=you
+WorkingDirectory=/home/you/status-page
+ExecStart=/usr/bin/python3 /home/you/status-page/status.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
