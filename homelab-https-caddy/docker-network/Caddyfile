@@ -1,0 +1,9 @@
+jellyfin.home.arpa {
+    tls internal
+    reverse_proxy jellyfin:8096
+}
+
+photos.home.arpa {
+    tls internal
+    reverse_proxy immich_server:2283
+}

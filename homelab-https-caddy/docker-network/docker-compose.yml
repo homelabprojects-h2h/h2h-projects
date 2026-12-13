@@ -1,0 +1,21 @@
+# Caddy on a shared Docker network called "proxy" (create it once: docker network create proxy).
+# The apps join the same network, so Caddy reaches them by container name and their own ports
+# don't need to be published at all.
+services:
+  caddy:
+    image: caddy:2
+    container_name: caddy
+    ports:
+      - 80:80
+      - 443:443
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+      - ./data:/data
+      - ./config:/config
+    networks:
+      - proxy
+    restart: unless-stopped
+
+networks:
+  proxy:
+    external: true
