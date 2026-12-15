@@ -12,7 +12,7 @@ Five free, self-hosted apps that everything else in a homelab sits on, in **one 
 
 These are the exact files from the video.
 
-▶ **Video walkthrough:** 5 Apps Every Homelab Should Run First (link added when it premieres)
+▶ **Video walkthrough:** [5 Apps Every Homelab Should Run First](https://www.youtube.com/watch?v=nwxy2SVsAkU) (premieres Dec 16)
 
 ![Homepage showing Pi-hole, Uptime Kuma, Vaultwarden and Caddy with live stats](screenshot.png)
 
