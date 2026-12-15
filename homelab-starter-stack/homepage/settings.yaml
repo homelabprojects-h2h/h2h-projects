@@ -1,0 +1,11 @@
+title: My Homelab
+theme: dark
+color: slate
+headerStyle: clean
+layout:
+  Apps:
+    style: row
+    columns: 4
+  Media:
+    style: row
+    columns: 2

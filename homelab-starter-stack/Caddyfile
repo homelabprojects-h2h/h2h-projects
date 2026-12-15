@@ -1,0 +1,19 @@
+home.home.arpa {
+    tls internal
+    reverse_proxy homepage:3000
+}
+
+pihole.home.arpa {
+    tls internal
+    reverse_proxy pihole:80
+}
+
+status.home.arpa {
+    tls internal
+    reverse_proxy uptime-kuma:3001
+}
+
+vault.home.arpa {
+    tls internal
+    reverse_proxy vaultwarden:80
+}

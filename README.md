@@ -9,5 +9,6 @@ Code and step-by-step guides for the hands-on projects from the **Homelab to Hyp
 | [Self-hosted Google Photos with Immich](self-hosted-google-photos-immich/) | Your own photo library with smart search, a map and phone backup, installed with Docker Compose |
 | [Self-hosted Netflix with Jellyfin](self-hosted-netflix-jellyfin/) | Your own streaming service for the films you own, with posters, a web player and TV apps, installed with Docker Compose |
 | [Free HTTPS for your homelab with Caddy](homelab-https-caddy/) | Real HTTPS for every homelab app with Caddy's own certificate authority: no warnings, no domain, nothing open to the internet |
+| [Homelab starter stack: 5 apps to run first](homelab-starter-stack/) | Caddy, Pi-hole, Uptime Kuma, Vaultwarden and Homepage in one folder and one Docker Compose file: HTTPS, ad blocking, alerts, passwords and a dashboard |
 
 Found a problem or have an idea? Open an issue.

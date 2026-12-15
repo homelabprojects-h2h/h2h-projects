@@ -1,0 +1,35 @@
+- Apps:
+    - Pi-hole:
+        icon: pi-hole.png
+        href: https://pihole.home.arpa/admin
+        description: Blocks ads for every device
+        widget:
+          type: pihole
+          url: http://pihole
+          version: 6
+          key: change-me   # the same Pi-hole password
+    - Uptime Kuma:
+        icon: uptime-kuma.png
+        href: https://status.home.arpa
+        description: Tells me when something breaks
+        widget:
+          type: uptimekuma
+          url: http://uptime-kuma:3001
+          slug: homelab
+    - Vaultwarden:
+        icon: vaultwarden.png
+        href: https://vault.home.arpa
+        description: My own password manager
+    - Caddy:
+        icon: caddy.png
+        href: https://home.home.arpa
+        description: HTTPS for everything
+- Media:
+    - Jellyfin:
+        icon: jellyfin.png
+        href: https://jellyfin.home.arpa
+        description: Films I own
+    - Immich:
+        icon: immich.png
+        href: https://photos.home.arpa
+        description: Photos and videos
